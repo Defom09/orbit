@@ -1,0 +1,10 @@
+{
+  "name": "My Linux PC",
+  "port": 8765,
+  "origin": "http://127.0.0.1:8765",
+  "allow_power": false,
+  "apps": {
+    "browser": {"name": "Firefox", "command": ["firefox"]},
+    "files": {"name": "Files", "command": ["nautilus"]}
+  }
+}

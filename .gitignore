@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.runtime/
+artifacts/
+shared/
+android/build/
+
+# Local credentials and generated artifacts
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+key.properties
+local.properties
+releases/
+*.tsbuildinfo

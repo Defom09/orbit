@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b1b"><meta name="description" content="Your personal Linux PC companion.">
+  <title>Orbit · Your PC, within reach</title>
+  <link rel="icon" href="/icon.svg"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <aside><a class="brand" href="/" aria-label="Orbit home"><span class="mark">◎</span> orbit<span class="tag">PERSONAL</span></a><div class="nav"><span class="selected">▣ &nbsp; My computer</span><span>Linux + Android</span></div><p class="aside-note">A little closer to home.<br>Your own space, wherever you are.</p></aside>
+  <main>
+    <header><span class="eyebrow">YOUR PERSONAL COMMAND CENTER</span><span class="badge" id="connection">Not paired</span></header>
+    <section class="intro"><h1>Your PC.<br><span>Within reach.</span></h1><p>Open an app. Lock your desk. Pick up where you left off.</p></section>
+    <div id="message" role="status" aria-live="polite"></div>
+    <section class="pair card" id="pair-panel"><div><span class="eyebrow">A CONNECTION YOU CONTROL</span><h2>Bring your computer along.</h2><p>Enter the code shown in the Orbit companion on your Linux PC. Each code works once and expires in five minutes.</p></div><form id="pair-form"><label for="code">Pairing code</label><input id="code" name="code" placeholder="Paste your PC’s pairing code" autocomplete="off" autocapitalize="none" spellcheck="false" required maxlength="32" minlength="32"><button class="primary" type="submit">Connect to my PC <span>↗</span></button><small>Access expires after 12 hours. Your PC can revoke it anytime.</small></form></section>
+    <div id="dashboard" hidden>
+      <section class="computer card"><div class="computer-icon" aria-hidden="true">▱</div><div><span class="eyebrow">CONNECTED COMPUTER</span><h2 id="pc-name">My Linux PC</h2><p id="pc-detail"></p></div><button id="disconnect" class="quiet">Disconnect ↗</button></section>
+      <div class="section-title"><h2>Make yourself at home</h2><span>QUICK ACTIONS</span></div>
+      <section class="actions" aria-label="PC controls"><button class="action" id="lock"><span class="action-icon">◇</span><strong>Lock computer</strong><span>Keep your workspace private</span><b>↗</b></button><button class="action" id="reboot"><span class="action-icon">↻</span><strong>Restart</strong><span>Give your PC a fresh start</span><b>↗</b></button><button class="action" id="poweroff"><span class="action-icon">⏻</span><strong>Shut down</strong><span>Power off when you’re done</span><b>↗</b></button></section>
+      <p class="hint" id="power-hint">Power controls must be enabled in your PC configuration.</p>
+      <div class="lower"><section class="card"><span class="eyebrow">YOUR SHORTCUTS</span><h2>A familiar place to start.</h2><div id="apps"></div><p class="hint">Only apps approved on your PC appear here.</p></section><section class="card activity"><span class="eyebrow">THIS SESSION</span><h2>Recent activity</h2><ul id="events"></ul></section></div>
+    </div>
+    <section class="roadmap"><span class="small-orbit">◎</span><div><strong>Orbit for Android is here.</strong><p>Live desktop, touch controls, keyboard shortcuts, and private file transfer. Enable desktop sharing in the PC companion.</p><p><a href="/download/orbit.apk">Download the Android APK ↗</a></p></div><span class="badge">PERSONAL PREVIEW</span></section>
+    <footer><span>Orbit / your personal connection</span><span id="transport">Local connection</span></footer>
+  </main>
+  <dialog id="confirm"><form method="dialog"><span class="eyebrow">YOU’RE IN CONTROL</span><h2 id="confirm-title">Confirm action</h2><p id="confirm-detail"></p><div class="dialog-buttons"><button value="cancel" class="quiet">Cancel</button><button value="confirm" class="primary">Confirm</button></div></form></dialog>
+</body></html>
