@@ -15,6 +15,11 @@ preview intended for a private Tailscale network.
 - Launch configured applications and optionally request lock, restart, or shutdown.
 - Explicit desktop sharing control; optional automatic startup and device-restricted code-free access.
 
+![Android radial controls in the emulator with a test desktop](docs/images/android-controls.png)
+
+The Android capture shows the actual app on a disposable emulator with a test
+desktop image; it does not demonstrate a live remote connection.
+
 ## Architecture
 
 | Directory | Responsibility |
@@ -75,7 +80,9 @@ The separate UI-check APK is built by `bash scripts/build-ui-check.sh`; its
 instrumentation clears saved pairing data and belongs on a disposable emulator.
 
 Verified during release preparation: 34 Python tests passed, the browser JavaScript
-passed its syntax check, and the Android APK built and passed signature verification.
+passed its syntax check, and the Android APK built and passed signature verification. The app installed and
+launched on a disposable Android emulator, and the radial-menu instrumentation
+passed navigation, drag selection, and full-screen exit checks.
 Live phone-to-PC control, physical-device performance, and unattended operation
 have not been reverified in this release audit.
 
